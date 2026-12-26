@@ -1,19 +1,19 @@
 {
-    "version": "2.3.3",
+    "version": "3.0.0-rc.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/phasehq/cli/releases/download/v2.3.3/phase_cli_2.3.3_windows_amd64.zip",
+            "url": "https://github.com/phasehq/cli/releases/download/v3.0.0-rc.1/phase_cli_3.0.0-rc.1_windows_amd64.zip",
             "bin": [
                 "phase.exe"
             ],
-            "hash": "50d75316aac0b81b76bae65f63064972fe4ca6fe744aff926796416c5ece9bc6"
+            "hash": "9a946453923d56d48bc1d257090985490d3438f37ed24286b0409638ef61f556"
         },
         "arm64": {
-            "url": "https://github.com/phasehq/cli/releases/download/v2.3.3/phase_cli_2.3.3_windows_arm64.zip",
+            "url": "https://github.com/phasehq/cli/releases/download/v3.0.0-rc.1/phase_cli_3.0.0-rc.1_windows_arm64.zip",
             "bin": [
                 "phase.exe"
             ],
-            "hash": "96c7f2a362c110d930d96277f7fc6a17f46aca5f36a220ad9d52ddf2954478cc"
+            "hash": "e86cfd5357f441aa1040748e7eb65b98ac6eb1becd1caeb205e5aca3efc35422"
         }
     },
     "homepage": "https://github.com/phasehq/cli",
